@@ -1,4 +1,4 @@
-Es muss zuerst ein JavaScript mit dem Inhalt von _Sonnenstatus.js_ angelegt werden. Name und/oder Ordner sind frei wählbar. Danach das Skript starten (im Log erscheinen beim allerersten Start nun eine bis mehrere Warnings).
+Es muss zuerst ein JavaScript mit dem Inhalt von _Sonnenstatus.js_ angelegt werden. Name und/oder Ordner sind frei wählbar. Im Skript kann man noch den Speicherort der Datenpunkte ändern (_Achtung: dann stimmen alle Datenpunkte im Widget nicht mehr und **müssen** geändert werden!_) und wann die tägliche Berechnung stattfinden soll. Danach das Skript starten (im Log erscheinen beim allerersten Start nun eine bis mehrere Warnings).
 
 Nun kann man das Widget (_Widget.txt_) in der gewünschten View anlegen bzw. importieren.
 
