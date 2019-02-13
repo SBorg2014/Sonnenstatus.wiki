@@ -1,2 +1,13 @@
 Es muss zuerst ein JavaScript mit dem Inhalt von _Sonnenstatus.js_ angelegt werden. Name und/oder Ordner sind frei wählbar. Danach das Skript starten (im Log erscheinen beim allerersten Start nun eine bis mehrere Warnings).
 
+Nun kann man das Widget (_Widget.txt_) in der gewünschten View anlegen bzw. importieren.
+
+In den **Eigenschaften** muss nun nur noch unter **CSS** folgendes eingetragen werden:
+
+`.img-hor {
+  transform: rotateY(180deg);
+  /* Rotate 180 degrees along the y-axis */
+}
+`
+
+Da für die Tageslängendifferenz Werte vom Vortag benötigt werden, wird die Anzeige erst nach 24h - 48h, je nach Zeitpunkt des ersten Starts und gesetztem Berechnungszeitpunktes, korrekt angezeigt.
