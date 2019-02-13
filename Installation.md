@@ -11,3 +11,7 @@ In den **Eigenschaften** muss nun nur noch unter **CSS** folgendes eingetragen w
 `
 
 Da für die Tageslängendifferenz Werte vom Vortag benötigt werden, wird die Anzeige erst nach 24h - 48h, je nach Zeitpunkt des ersten Starts und gesetztem Berechnungszeitpunktes, korrekt angezeigt.
+
+Die beiden von mir benutzten Icons findet man unter https://icon-icons.com/de/symbol/Tag-Nacht-Mond-Sonne/88836
+ 
+Einfach als PNG herunterladen und mit dem Dateimanager bspw. unter **/vis.0/Wettericons/** (dann stimmt auch der Pfad und am Widget ist keinerlei Änderung nötig) wieder hochladen (es sind keine Änderungen an den Icons nötig).
