@@ -21,4 +21,4 @@ Gegenüber dem normalen Widget zeigt es an:
 # Voraussetzung:
 1. Sonnenstatus.js
 1. Sonnenstatus.widget
-1. **justGage Widgets**-Adapter
+1. installierter **justGage Widgets**-Adapter
