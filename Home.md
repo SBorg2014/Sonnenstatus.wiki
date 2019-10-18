@@ -6,7 +6,7 @@ Widget "Sonnenstatus" für die View des ioBroker
 Gegenüber dem normalen Widget zeigt es an:
 
 **im Tag-Modus**
-* Sonnenmittel (=Sonnenhöchsstand)
+* Sonnenmittel (=Sonnenhöchststand)
 * aktuelle Tageslänge
 * Tageslängendifferenz zum Vortag
 * restliches Tageslicht für heute
